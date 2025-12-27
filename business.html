@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Business Phishing Detection Extension</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at top, #0b0b0b, #000000);
+      background-size: 400% 400%;
+      animation: bgPulse 12s ease infinite;
+      color: #eaeaea;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgPulse {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 34px;
+      color: #00f5ff;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #9ca3af;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(15, 15, 15, 0.92);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 35px;
+      box-shadow: 0 0 25px rgba(0, 245, 255, 0.15);
+      animation: fadeUp 1.2s ease;
+      border: 1px solid rgba(0, 245, 255, 0.15);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #00f5ff;
+    }
+
+    .card p {
+      line-height: 1.7;
+      color: #d1d5db;
+    }
+
+    /* 🔽 IMAGE SIZE REDUCED HERE */
+    .image-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .image-box img {
+      width: 100%;
+      max-width: 180px;   /* reduced from 300px */
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,245,255,0.25);
+      border: 1px solid rgba(0,245,255,0.25);
+      background: #000;
+    }
+
+    .download-btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: linear-gradient(90deg, #00f5ff, #4f46e5);
+      color: #000;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 20px rgba(0,245,255,0.6);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      color: #e5e7eb;
+    }
+
+    .step {
+      background: rgba(0, 245, 255, 0.08);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border-left: 3px solid #00f5ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9ca3af;
+      font-size: 14px;
+    }
+
+    /* Floating cyber particles */
+    .floating {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .floating span {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #00f5ff;
+      opacity: 0.5;
+      animation: float 18s linear infinite;
+      bottom: -100px;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #00f5ff;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-1200px) scale(0.4);
+        opacity: 0;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="index.html" class="back-button" style="display:inline-block;margin:12px;padding:8px 12px;background:#ffffff;color:#000000;border-radius:6px;text-decoration:none;">← Back</a>
+
+<!-- Floating particles -->
+<div class="floating">
+  <span style="left:10%; animation-duration:14s;"></span>
+  <span style="left:25%; animation-duration:20s;"></span>
+  <span style="left:40%; animation-duration:16s;"></span>
+  <span style="left:55%; animation-duration:22s;"></span>
+  <span style="left:70%; animation-duration:18s;"></span>
+  <span style="left:85%; animation-duration:24s;"></span>
+</div>
+
+  <!-- Header -->
+  <header>
+    <h1>Business Phishing Detection Extension</h1>
+    <p>Protect your business from fake websites, emails, and scams</p>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+
+    <!-- About Extension -->
+    <div class="card">
+      <h2>About This Extension</h2>
+      <p>
+        The <strong>Business Phishing Detection Extension</strong> helps organizations
+        identify fraudulent business websites, fake login pages, and scam portals.
+        It analyzes URLs, page content, and behavior patterns to warn users before
+        they enter sensitive business credentials.
+      </p>
+    </div>
+
+    <!-- Download Section -->
+    <div class="card">
+      <h2>Download Extension</h2>
+      <p>
+        Click the button below to download the Business Phishing Detection Extension.
+      </p>
+
+      <!-- Direct ZIP download with JS fallback -->
+      <a href="business-extension.zip" id="download-zip" class="download-btn" download="business-extension.zip">Download Extension</a>
+
+      <p style="margin-top:10px; font-size:14px;">
+        Supported Browsers: Google Chrome, Microsoft Edge
+      </p>
+    </div>
+
+    <!-- Installation Instructions -->
+    <div class="card">
+      <h2>Installation Instructions</h2>
+
+      <div class="step">
+        <strong>Step 1:</strong> Download the extension ZIP file from the button above.
+      </div>
+
+      <div class="step">
+        <strong>Step 2:</strong> Extract the ZIP file to any folder on your system.
+      </div>
+
+      <div class="step">
+        <strong>Step 3:</strong> Open your browser and go to:
+        <br><strong>chrome://extensions</strong>
+      </div>
+
+      <div class="step">
+        <strong>Step 4:</strong> Enable <strong>Developer Mode</strong> (top-right corner).
+      </div>
+
+      <div class="step">
+        <strong>Step 5:</strong> Click <strong>Load Unpacked</strong> and select the extracted folder.
+      </div>
+    </div>
+
+    <!-- Setup & Usage -->
+    <div class="card">
+      <h2>Setup & Usage Process</h2>
+
+      <ul>
+        <li>Once installed, the extension icon will appear in your browser toolbar.</li>
+        <li>Open any business-related website (banking, CRM, company login pages).</li>
+        <li>The extension automatically scans the website in real-time.</li>
+        <li>If a phishing threat is detected, a warning alert is shown immediately.</li>
+        <li>You can view risk level, threat reason, and safety tips in the extension popup.</li>
+      </ul>
+
+      <p>
+        This extension is designed to work silently in the background and does not
+        affect normal browsing speed.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Phishing Detection Project | Business Security Extension
+  </footer>
+
+  <script>
+  // Ensure download works on mobile (iOS-aware)
+  (function(){
+    function isIOS() {
+      return (/iPad|iPhone|iPod/.test(navigator.userAgent)) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    }
+    function triggerDownload(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = filename; document.body.appendChild(a);
+      if (isIOS()) window.open(url, '_blank'); else a.click();
+      a.remove(); setTimeout(()=>URL.revokeObjectURL(url),10000);
+    }
+    const link = document.getElementById('download-zip'); if (!link) return;
+    link.addEventListener('click', async function(e){
+      e.preventDefault();
+      const url = link.getAttribute('href') || 'business-extension.zip';
+      const filename = link.getAttribute('download') || 'business-extension.zip';
+      try {
+        const head = await fetch(url, { method: 'HEAD' });
+        if (head.ok) { const blob = await fetch(url).then(r=>r.blob()); triggerDownload(blob, filename); return; }
+      } catch (err) {}
+      const message = 'Placeholder: business-extension.zip not found.\nPlace the real ZIP in the project folder to download the real extension.';
+      triggerDownload(new Blob([message], { type: 'application/zip' }), filename);
+    });
+  })();
+  </script>
+
+</body>
+</html>

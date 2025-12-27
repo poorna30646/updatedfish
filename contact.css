@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(45deg, #f4f6fa, #e8f4fd, #f0f8ff);
+  background-size: 400% 400%;
+  animation: backgroundShift 10s ease infinite;
+  color: #333;
+}
+
+@keyframes backgroundShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header */
+.contact-header {
+  background: #0a2540;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.contact-header p {
+  margin-top: 8px;
+  opacity: 0.9;
+}
+
+/* Layout */
+.contact-container {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* Contact Info */
+.contact-info {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.contact-info h2 {
+  margin-bottom: 15px;
+  color: #0a2540;
+}
+
+.phone {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0a2540;
+  margin: 10px 0;
+}
+
+.info-text {
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Form */
+.contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #0a2540;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact-form button {
+  background: #0a2540;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #143a63;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}

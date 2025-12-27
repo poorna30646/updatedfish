@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Education Phishing Detection Extension</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at top, #0b0b0b, #000000);
+      background-size: 400% 400%;
+      animation: bgPulse 12s ease infinite;
+      color: #eaeaea;
+      overflow-x: hidden;
+    }
+
+    @keyframes bgPulse {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 34px;
+      color: #00f5ff;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #9ca3af;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(15, 15, 15, 0.92);
+      border-radius: 14px;
+      padding: 28px;
+      margin-bottom: 35px;
+      box-shadow: 0 0 25px rgba(0, 245, 255, 0.15);
+      animation: fadeUp 1.2s ease;
+      border: 1px solid rgba(0, 245, 255, 0.15);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #00f5ff;
+    }
+
+    .card p {
+      line-height: 1.7;
+      color: #d1d5db;
+    }
+
+    /* 🔽 IMAGE SIZE REDUCED HERE */
+    .image-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .image-box img {
+      width: 100%;
+      max-width: 180px;   /* reduced from 300px */
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,245,255,0.25);
+      border: 1px solid rgba(0,245,255,0.25);
+      background: #000;
+    }
+
+    .download-btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: linear-gradient(90deg, #00f5ff, #4f46e5);
+      color: #000;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      margin-top: 10px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .download-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 20px rgba(0,245,255,0.6);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      color: #e5e7eb;
+    }
+
+    .step {
+      background: rgba(0, 245, 255, 0.08);
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border-left: 3px solid #00f5ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9ca3af;
+      font-size: 14px;
+    }
+
+    /* Floating cyber particles */
+    .floating {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .floating span {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      background: #00f5ff;
+      opacity: 0.5;
+      animation: float 18s linear infinite;
+      bottom: -100px;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #00f5ff;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.7;
+      }
+      100% {
+        transform: translateY(-1200px) scale(0.4);
+        opacity: 0;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="index.html" class="back-button" style="display:inline-block;margin:12px;padding:8px 12px;background:#ffffff;color:#000000;border-radius:6px;text-decoration:none;">← Back</a>
+<!-- Floating particles -->
+<div class="floating">
+  <span style="left:10%; animation-duration:14s;"></span>
+  <span style="left:25%; animation-duration:20s;"></span>
+  <span style="left:40%; animation-duration:16s;"></span>
+  <span style="left:55%; animation-duration:22s;"></span>
+  <span style="left:70%; animation-duration:18s;"></span>
+  <span style="left:85%; animation-duration:24s;"></span>
+</div>
+
+<header>
+  <h1>Education Phishing Detection Extension</h1>
+  <p>Protect students, teachers, and institutions from fake education portals</p>
+</header>
+
+<div class="container">
+
+  <!-- About -->
+  <div class="card">
+    <h2>About This Extension</h2>
+    <p>
+      The <strong>Education Phishing Detection Extension</strong> is designed to
+      protect students, faculty, and educational institutions from phishing attacks
+      such as fake university portals, scholarship scams, online exam fraud, and
+      learning platform impersonation.
+    </p>
+
+  </div>
+
+  <!-- Download -->
+  <div class="card">
+    <h2>Download Extension</h2>
+    <p>Download the Education Phishing Detection Extension below.</p>
+
+    <a href="education-extension.zip" id="download-zip" class="download-btn" download="education-extension.zip">Download Extension</a>
+
+    <p style="font-size:14px; margin-top:10px;">
+      Supported Browsers: Chrome, Edge
+    </p>
+  </div>
+
+  <!-- Installation -->
+  <div class="card">
+    <h2>Installation Instructions</h2>
+
+    <div class="step"><strong>Step 1:</strong> Download the extension ZIP file.</div>
+    <div class="step"><strong>Step 2:</strong> Extract the ZIP file.</div>
+    <div class="step"><strong>Step 3:</strong> Open <strong>chrome://extensions</strong>.</div>
+    <div class="step"><strong>Step 4:</strong> Enable <strong>Developer Mode</strong>.</div>
+    <div class="step"><strong>Step 5:</strong> Click <strong>Load Unpacked</strong> and select the folder.</div>
+  </div>
+
+  <!-- Setup -->
+  <div class="card">
+    <h2>Setup & Usage Process</h2>
+    <ul>
+      <li>Extension activates automatically after installation.</li>
+      <li>Visit education-related websites (LMS, portals, exam sites).</li>
+      <li>Real-time scanning detects phishing or fake portals.</li>
+      <li>Instant alerts warn users before data is entered.</li>
+      <li>Popup explains risk level and safety guidance.</li>
+    </ul>
+  </div>
+
+</div>
+
+<footer>
+  © 2025 Phishing Detection Project | Education Security Extension
+</footer>
+
+<script>
+// Ensure download works on mobile (iOS-aware)
+(function(){
+  function isIOS() {
+    return (/iPad|iPhone|iPod/.test(navigator.userAgent)) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  }
+  function triggerDownload(blob, filename) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a);
+    if (isIOS()) window.open(url, '_blank'); else a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),10000);
+  }
+  const link = document.getElementById('download-zip'); if (!link) return;
+  link.addEventListener('click', async function(e){
+    e.preventDefault();
+    const url = link.getAttribute('href') || 'education-extension.zip';
+    const filename = link.getAttribute('download') || 'education-extension.zip';
+    try {
+      const head = await fetch(url, { method: 'HEAD' });
+      if (head.ok) { const blob = await fetch(url).then(r=>r.blob()); triggerDownload(blob, filename); return; }
+    } catch (err) {}
+    const message = 'Placeholder: education-extension.zip not found.\nPlace the real ZIP in the project folder to download the real extension.';
+    triggerDownload(new Blob([message], { type: 'application/zip' }), filename);
+  });
+})();
+</script>
+
+</body>
+</html>
