@@ -11,8 +11,8 @@
     <!-- ================= HEADER ================= -->
     <header class="header">
         <h1 class="project-name">Secure Web Extensions</h1>
-
-        <nav class="nav">
+                <button id="nav-toggle" class="nav-toggle" aria-label="Open navigation">☰</button>
+                <nav class="nav" aria-hidden="true">
             <a href="business.html">Business</a>
             <a href="education.html">Education</a>
             <a href="banking.html">Banking</a>
@@ -20,6 +20,23 @@
             <a href="contact.html">Contact</a>
         </nav>
     </header>
+
+        <script>
+            (function(){
+                const btn = document.getElementById('nav-toggle');
+                const nav = document.querySelector('.nav');
+                if (!btn || !nav) return;
+                btn.addEventListener('click', function(e){
+                    const open = nav.classList.toggle('open');
+                    nav.setAttribute('aria-hidden', String(!open));
+                    btn.setAttribute('aria-expanded', String(open));
+                });
+                // close nav when clicking a link (mobile)
+                nav.addEventListener('click', function(e){ if(e.target.tagName==='A') { nav.classList.remove('open'); nav.setAttribute('aria-hidden','true'); btn.setAttribute('aria-expanded','false'); } });
+                // close on outside click
+                document.addEventListener('click', function(e){ if (!nav.contains(e.target) && e.target !== btn) { nav.classList.remove('open'); nav.setAttribute('aria-hidden','true'); btn.setAttribute('aria-expanded','false'); } });
+            })();
+        </script>
 
     <!-- ================= MAIN CONTENT ================= -->
     <main class="main">
